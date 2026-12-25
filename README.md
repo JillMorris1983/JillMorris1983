@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hey all, I'm JillMorris1983
 
-<!--
-**JillMorris1983/JillMorris1983** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer science student · C++
 
-Here are some ideas to get you started:
+Cloud engineer | Python. Getting better at Dart. Enjoys cycling. Native Finnish, fluent Catalan. 🧠 🎨
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**A few things about me:** Computer science student · C++.
+
+**Daily drivers:** Bash, Zig, TypeScript, TypeScript, React & Node.js, Python & Django, C
+
+**Currently:** Exploring Python; Around Dusseldorf Germany.
+
+**Away from the keyboard:** Loves martial arts. Collecting hobbies faster than time.
